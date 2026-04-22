@@ -44,3 +44,10 @@
 
 <img width="861" height="513" alt="image" src="https://github.com/user-attachments/assets/bac06efe-4a68-44fb-804b-d5ca97c6096a" />
 <img width="862" height="245" alt="image" src="https://github.com/user-attachments/assets/58545744-24b0-437e-bc58-65cc14d63e5f" />
+
+***
+**To check the HR_NEW user**
+
+<img width="870" height="517" alt="image" src="https://github.com/user-attachments/assets/355e1604-04c1-43c4-be43-31d118664a67" />
+
+***
