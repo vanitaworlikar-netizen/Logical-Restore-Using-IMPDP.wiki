@@ -28,3 +28,10 @@
 <img width="797" height="524" alt="image" src="https://github.com/user-attachments/assets/4b6c5c84-9b6d-4941-bb9e-93c7403c9987" />
 <img width="799" height="60" alt="image" src="https://github.com/user-attachments/assets/3f6b5411-3bf2-42aa-a106-2f4054793393" />
 
+***
+**The IMPDP operation for schema HR was executed successfully. All objects including tables, data, and related database components were imported from the dump file exp_schema.dmp into the database.**
+
+<img width="797" height="516" alt="image" src="https://github.com/user-attachments/assets/91f16aba-72a6-4131-a4b2-2ab2b98bcfe1" />
+<img width="798" height="237" alt="image" src="https://github.com/user-attachments/assets/28e2d7f3-c9cd-4fb2-bc24-7393a773b94d" />
+
+***
