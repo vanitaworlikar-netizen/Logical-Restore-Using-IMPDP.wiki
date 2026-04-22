@@ -51,3 +51,8 @@
 <img width="870" height="517" alt="image" src="https://github.com/user-attachments/assets/355e1604-04c1-43c4-be43-31d118664a67" />
 
 ***
+**I checked the HR_NEW user using dba_users. It shows that HR_NEW is created successfully and its default tablespace is SYSAUX. This confirms that the HR_NEW schema exists in the database and is correctly assigned to the SYSAUX tablespace**
+
+<img width="864" height="525" alt="image" src="https://github.com/user-attachments/assets/84670bd1-327f-42a5-afc9-8b74c3362919" />
+
+***
