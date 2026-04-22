@@ -38,4 +38,6 @@
 ****To check the HR user****
 
 <img width="801" height="525" alt="image" src="https://github.com/user-attachments/assets/d987fc0d-bc41-4107-9062-8dae4d2a9d0e" />
-<img width="801" height="525" alt="image" src="https://github.com/user-attachments/assets/d987fc0d-bc41-4107-9062-8dae4d2a9d0e" />
+
+***
+
