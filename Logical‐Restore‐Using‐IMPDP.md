@@ -40,4 +40,7 @@
 <img width="801" height="525" alt="image" src="https://github.com/user-attachments/assets/d987fc0d-bc41-4107-9062-8dae4d2a9d0e" />
 
 ***
+**I used Data Pump import with REMAP_SCHEMA option. I imported the HR schema into a new schema HR_NEW using the command impdp system/oracle directory=imp_backup dumpfile=exp_schema.dmp logfile=expschema2.log remap_schema=hr:hr_new. All tables, views, and other objects were successfully imported.**
 
+<img width="861" height="513" alt="image" src="https://github.com/user-attachments/assets/bac06efe-4a68-44fb-804b-d5ca97c6096a" />
+<img width="862" height="245" alt="image" src="https://github.com/user-attachments/assets/58545744-24b0-437e-bc58-65cc14d63e5f" />
