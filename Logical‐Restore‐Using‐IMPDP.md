@@ -12,3 +12,13 @@
 <img width="828" height="40" alt="image" src="https://github.com/user-attachments/assets/f03abfb5-a701-477e-bca2-50f56f7a6bc4" />
 
 ***
+**The schema dump file was successfully copied from /u01/expbackup/ to /u01/impbackup/, confirming correct data transfer for IMPDP import use.**
+
+<img width="799" height="94" alt="image" src="https://github.com/user-attachments/assets/34515978-4442-4dbd-a545-3aaa626a960e" />
+
+***
+**The Logical directory IMP_BACKUP was created successfully and read/write permissions were granted to the system user.**
+
+<img width="796" height="171" alt="image" src="https://github.com/user-attachments/assets/54ed3d3c-57dd-44d7-8baf-a6d6c657d72c" />
+
+***
