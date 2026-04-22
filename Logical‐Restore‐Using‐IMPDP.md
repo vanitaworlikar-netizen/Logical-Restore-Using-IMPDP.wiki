@@ -25,6 +25,6 @@
 **The user HR was successfully dropped from the database using the CASCADE option, and the verification query helps confirm the current list of active database users.**
 
 <img width="800" height="523" alt="image" src="https://github.com/user-attachments/assets/2e0bb1fe-4988-47b0-9eb4-cde946e620d7" />
-
 <img width="797" height="524" alt="image" src="https://github.com/user-attachments/assets/4b6c5c84-9b6d-4941-bb9e-93c7403c9987" />
+<img width="799" height="60" alt="image" src="https://github.com/user-attachments/assets/3f6b5411-3bf2-42aa-a106-2f4054793393" />
 
